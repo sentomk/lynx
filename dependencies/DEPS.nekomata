@@ -1,0 +1,13 @@
+import sys
+
+sys.path.insert(0, root_dir)
+import dependencies.revision as revision
+
+deps = {
+    'third_party/nekomata': {
+        'type': 'git',
+        'url': 'https://github.com/sentomk/Nekomata.git',
+        'commit': revision.NEKOMATA,
+        'ignore_in_git': True,
+    },
+}

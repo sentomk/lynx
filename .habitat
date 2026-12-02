@@ -7,6 +7,7 @@ solutions = [
         'target_deps_files': {
             'clay': 'dependencies/DEPS.clay',
             'dev': 'dependencies/DEPS.dev',
+            'nekomata': 'dependencies/DEPS.nekomata',
             'extension': 'dependencies/DEPS.extension',
             'sparkling': 'dependencies/DEPS.sparkling',
             'tasm': 'dependencies/DEPS.tasm',

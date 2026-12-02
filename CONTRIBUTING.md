@@ -26,6 +26,15 @@ We’re always open to new ideas! If you have a suggestion, please:
 Unsure where to start? You can find beginner-friendly issues using the “good first issue” label.
 Working on these issues helps you get familiar with the codebase before tackling more complex problems.
 
+For Android arm64 native hot-reload development, run the following command
+from the Lynx repository root to fetch Nekomata into `third_party/nekomata`.
+
+```sh
+tools/hab sync . --target nekomata --target-only
+```
+
+The source revision is pinned in `dependencies/revision.py`.
+
 ### Pull Requests
 
 When you’re ready to make a code change, please create a Pull Request:
